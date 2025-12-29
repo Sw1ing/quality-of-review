@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+*.pkl
+*.pt
+*.log
+/data/test_data/output/
+figs/
+.env
